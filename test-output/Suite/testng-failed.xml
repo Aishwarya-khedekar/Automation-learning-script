@@ -3,22 +3,13 @@
 <suite name="Failed suite [Suite]" guice-stage="DEVELOPMENT">
   <test thread-count="5" name="Test(failed)">
     <classes>
-      <class name="crossBrowserTesting.MyntraCrossBrowsing">
+      <class name="com.runner.CucumberRunner">
         <methods>
-          <include name="CloseBrowser"/>
-          <include name="Eligiblelink"/>
-          <include name="NavigateMyntra"/>
-          <include name="Terms$Conditions"/>
-          <include name="product"/>
-          <include name="SwitchToMainWindow"/>
-          <include name="NavigateToMyntra"/>
-          <include name="Wishlist"/>
-          <include name="windowHnadling"/>
-          <include name="Pincode"/>
-          <include name="launchbrowser"/>
-          <include name="NavigateToLocalPage"/>
+          <include name="setUpClass"/>
+          <include name="tearDownClass"/>
+          <include name="runScenario" invocation-numbers="0 1 2"/>
         </methods>
-      </class> <!-- crossBrowserTesting.MyntraCrossBrowsing -->
+      </class> <!-- com.runner.CucumberRunner -->
     </classes>
   </test> <!-- Test(failed) -->
 </suite> <!-- Failed suite [Suite] -->
