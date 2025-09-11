@@ -10,5 +10,5 @@ Feature: TiraBeautySearch
     Examples: 
       | Search      | ExpUrl                                             |
       | shampoo     | https://www.tirabeauty.com/products/?q=shampoo     |
-      | lipstick    | https://www.tirabeauty.com/products/?q=lipstic    |
+      | lipstick    | https://www.tirabeauty.com/products/?q=lipstick    |
       | moisturiser | https://www.tirabeauty.com/products/?q=moisturiser |
